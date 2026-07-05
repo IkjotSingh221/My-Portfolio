@@ -26,8 +26,11 @@ function BulletText({ text }: { text: string }) {
 }
 
 function TimelineMarker() {
+  // The parent container carries the left padding (pl-8 / md:pl-10), so the
+  // dot must be pulled back that far — plus half its own 12px width — to sit
+  // centered on the border-l line rather than up against the heading text.
   return (
-    <span className="absolute -left-[7px] top-1.5 h-3 w-3 rounded-full border-2 border-accent bg-background" />
+    <span className="absolute -left-[38px] top-1.5 h-3 w-3 rounded-full border-2 border-accent bg-background md:-left-[46px]" />
   );
 }
 
